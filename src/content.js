@@ -15,7 +15,7 @@ export const C = {
   address: 'MOZ Tsalala Market, Bairro Tsalala, Matola',
   email: 'contacto@primeconsultmz.com', // TROCAR pelo email real
   phone: '+258 84 781 4516',
-  whatsapp: '25865275863', // confirmar: é diferente do telefone acima
+  whatsapp: '258847814516', // confirmar: é diferente do telefone acima
   social: {
     facebook: 'https://www.facebook.com/share/1JWyURqkSr/',
     instagram: 'https://www.instagram.com/prime_consultmz/',
