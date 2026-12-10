@@ -23,7 +23,7 @@ export const C = {
   },
   hours: [['Segunda - Sexta', '08:00 - 16:00'], ['Sábado - Domingo', 'Fechado'], ['Online (WhatsApp)', 'Diariamente: 08:00 - 20:00']],
   img: { hero: '/img/hero.svg', cta: '/img/cta.png', partner: '/img/partner.png', stats: '/img/stats.png', about1: '/img/about1.png', about2: '/img/about2.png' },
-  stats: [[7, 'Pessoas na equipa'], [5, 'Anos de experiência'], [60, 'Clientes']],
+  stats: [[7, 'Pessoas na equipa'], [15, 'Anos de experiência'], [60, 'Clientes']],
   services,
   footerServices: services.map(s => s.t),
   values: [['scale', 'Integridade', 'Assumimos a nossa responsabilidade com honestidade e transparência, mesmo quando a notícia não é a que o cliente esperava.'], ['target', 'Dedicação', 'Actuamos com foco no resultado do cliente: identificamos prioridades e propomos caminhos seguros para crescer.'], ['brief', 'Profissionalismo', 'Entregamos com rigor técnico e prazos cumpridos, para que o cliente se concentre no que faz melhor.']],
